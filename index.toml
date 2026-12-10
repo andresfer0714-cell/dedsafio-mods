@@ -118,8 +118,3 @@ metafile = true
 file = "mods/txnilib.pw.toml"
 hash = "60678498168a8e4cbe15add9a6d30486159d29b968f89a706cbfa3e19a2ea8b0"
 metafile = true
-
-[[files]]
-file = "resourcepacks/cats-animated-totem.pw.toml"
-hash = "82b044e39637d9333d05d1bdb3e5201d50be00c130c89acd2e0835e3f5b47d15"
-metafile = true
