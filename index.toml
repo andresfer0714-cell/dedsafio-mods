@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "desktop.ini"
-hash = "d6da3d62b022b64461efee5c6a9dabf62f6d78095e28a0cd90f195acd3836993"
-
-[[files]]
 file = "mods/sodium.pw.toml"
 hash = "4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164"
 metafile = true
