@@ -1,0 +1,13 @@
+name = "Literal Sky Block (Unofficial port)"
+filename = "literal-sky-block-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lactMVNF/versions/PnKNCF4v/literal-sky-block-1.1.0.jar"
+hash-format = "sha512"
+hash = "e5ed4ec4ee094930415336f62bfad2eb50736cb4452e3a47fae44d2e84c6b3e00913e2659fe0349504f98cabb9bfd97aef3f7c7a1760f8580eb0a21fad9fd836"
+
+[update]
+[update.modrinth]
+mod-id = "lactMVNF"
+version = "PnKNCF4v"

@@ -1,0 +1,13 @@
+name = "TxniLib"
+filename = "txnilib-2.0.0+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vBbPDuOs/versions/jwtDOHZ2/txnilib-2.0.0%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "a58eb5acf142f96b2ecd71a7658e78bbe0ac52703c6ba1afcf274c2074d16a0872d78e33c206c1eb12a029f540214f6c945fe953b8058cc5b22197d483f2e590"
+
+[update]
+[update.modrinth]
+mod-id = "vBbPDuOs"
+version = "jwtDOHZ2"

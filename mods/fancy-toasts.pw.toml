@@ -1,0 +1,13 @@
+name = "Fancy Toasts | Better Advancements"
+filename = "fancytoasts-1.6.0-fabric-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eUziWqPC/versions/lIraTTgh/fancytoasts-1.6.0-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "b93d04eae9b4cea6b01e74791f928ef139508710ab54067a8edf059d2ca89732f5ba58f975400b120cd50586754ab05af7da3c47189352a68b6c017da49d7e09"
+
+[update]
+[update.modrinth]
+mod-id = "eUziWqPC"
+version = "lIraTTgh"
