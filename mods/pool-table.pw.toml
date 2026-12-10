@@ -1,0 +1,13 @@
+name = "Pool Table 🎱"
+filename = "pooltable-fabric-1.8.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f72d56e600e675f1a30f79ccb0b8f2e93fe618fd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10067711
+project-id = 1752268

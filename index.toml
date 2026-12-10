@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "agregar_mods.bat"
-hash = "819ea28f3750a56f20e6e2e7e76016e92522af7c61fd11737bf047b4ed69a987"
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
 metafile = true
@@ -12,6 +8,11 @@ metafile = true
 [[files]]
 file = "mods/betterf3.pw.toml"
 hash = "7d1815ec4f2098c4de8b01494373d84da8a5104accd5ae028a2a020595646082"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf.pw.toml"
+hash = "c029c45f0f8566179de05ce57a72c0feb492523d9b90828bb27b81239031f662"
 metafile = true
 
 [[files]]
@@ -41,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
+hash = "ebc0a137f904c9e1916f8b4325c221d12415a63c5c73add43851818b1b1a1289"
 metafile = true
 
 [[files]]
@@ -82,6 +83,11 @@ metafile = true
 [[files]]
 file = "mods/plasmo-voice.pw.toml"
 hash = "1b38e2ec8e5c63d80140f334245f8a46c12eb04448ceae9c4788a70d8baf8001"
+metafile = true
+
+[[files]]
+file = "mods/pool-table.pw.toml"
+hash = "c22a53d47a348520d0456ba3e234b72830466f613c6a77045cea7fb45a777867"
 metafile = true
 
 [[files]]
