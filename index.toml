@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/dedsafio4.pw.toml"
-hash = "9c2091748e800a906db29ddef703cc9033b50b47efd0918d92967a799dd6ddd1"
+hash = "bd95e55f9aaf7ba78ab516bc198cf2021f33f48741e9202712183d5774ef3adf"
 metafile = true
 
 [[files]]
@@ -68,11 +68,6 @@ metafile = true
 [[files]]
 file = "mods/literal-sky-block-unofficial-port.pw.toml"
 hash = "c754ab456f07112141c212381a23f72a2bce7ffa899d9bff3f19e0082b05ac67"
-metafile = true
-
-[[files]]
-file = "mods/menudedsa.pw.toml"
-hash = "1cfcb01ce6011bbefb516367a57208a785aef250a63a42584f16ecc25921de4e"
 metafile = true
 
 [[files]]
