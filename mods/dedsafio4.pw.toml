@@ -1,8 +1,8 @@
 name = "DEDsafio4"
-filename = "menudedsa-v2.jar"
+filename = "DEDsafio4FanByNavithLabs-1.4.22-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/andresfer0714-cell/dedsafio-mods/releases/download/mods-v2/menudedsa-v2.jar"
+url = "https://github.com/andresfer0714-cell/dedsafio-mods/releases/download/mods-v1/DEDsafio4FanByNavithLabs-1.4.22-1.21.1.jar"
 hash-format = "sha256"
-hash = "6c7c0f634a91f6fa47936085bc3f1d4bf44160d5b91f4009e4e3a68cdf6e0de7"
+hash = "0491f35b1cf4c91caef255c5f5428b6ff5f8bb60b60f26c304cd514ce0686e32"

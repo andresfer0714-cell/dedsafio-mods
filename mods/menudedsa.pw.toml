@@ -1,8 +1,8 @@
 name = "menudedsa"
-filename = "menudedsa-1.5.0.jar"
+filename = "menudedsa-v2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/andresfer0714-cell/dedsafio-mods/releases/download/mods-v1/menudedsa-1.5.0.jar"
+url = "https://github.com/andresfer0714-cell/dedsafio-mods/releases/download/mods-v2/menudedsa-v2.jar"
 hash-format = "sha256"
-hash = "02ab06a2921a6f8c54b43efd6049899df85dba20efafb0183ea19103ec171083"
+hash = "6c7c0f634a91f6fa47936085bc3f1d4bf44160d5b91f4009e4e3a68cdf6e0de7"
