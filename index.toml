@@ -121,6 +121,10 @@ hash = "4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164"
 metafile = true
 
 [[files]]
+file = "mods/spawncontrol-1.0.0.jar"
+hash = "3965b33ed0e75cb4ce48afa986aab7b8a16a24e3642d622e5ca2e7ae69698736"
+
+[[files]]
 file = "mods/txnilib.pw.toml"
 hash = "60678498168a8e4cbe15add9a6d30486159d29b968f89a706cbfa3e19a2ea8b0"
 metafile = true
