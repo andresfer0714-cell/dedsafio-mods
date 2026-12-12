@@ -1,0 +1,13 @@
+name = "Moog's Structure Lib (moogs_structures)"
+filename = "MoogsStructureLib-fabric-1.21.1-4.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9cf005f025114f6ac0eea4e2478825fcb4ce2c37"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10171257
+project-id = 1337167

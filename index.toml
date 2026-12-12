@@ -56,6 +56,11 @@ hash = "8b8bd0d850e997ae5c80d40b1da0d0b04fa08d64a11e6b140bad3f073c6c0434"
 metafile = true
 
 [[files]]
+file = "mods/hearths.pw.toml"
+hash = "aa2ee25935ff64f2626023b07c4a5eb750e3ea4a6225dc028d5fbe503d01e9c1"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
 metafile = true
@@ -76,8 +81,18 @@ hash = "e7480d78e1467ec52d510b246b4682d547999bceaba1d0d2f60431bdb5a50ae9"
 metafile = true
 
 [[files]]
+file = "mods/mns-moogs-nether-structures.pw.toml"
+hash = "6a799bdc1152d3e1db14f279dfc5227b99a6b69c638de9cdceb407e07538fa1b"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "b9651d06e56ad51c1cdcf4b03b6a34328b7dc941f263ff92b189ee26a47cc224"
+metafile = true
+
+[[files]]
+file = "mods/moogs-structure-lib.pw.toml"
+hash = "333c34e3de821f145bbc4b491bedae541bc229172386612813d1f2dd4fc65ffe"
 metafile = true
 
 [[files]]
