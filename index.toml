@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/adventurez.pw.toml"
+hash = "7e724c0a4095893d12e667c37e8ec863c39945ed13b79dda82740a1c64d53441"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
 metafile = true
@@ -42,12 +47,22 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "ebc0a137f904c9e1916f8b4325c221d12415a63c5c73add43851818b1b1a1289"
+hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
 
 [[files]]
 file = "mods/fancy-toasts.pw.toml"
 hash = "0b9167a299b633d52d4c360123ce4c6ad14094863a45566eb40694b2d1bbb018"
+metafile = true
+
+[[files]]
+file = "mods/formations-nether.pw.toml"
+hash = "7d2556c288b12cef4a353656da58802a1882c3524b6eeccb8600615cf936e419"
+metafile = true
+
+[[files]]
+file = "mods/formations.pw.toml"
+hash = "9dfb2db80792f779f77273123db29e420ee5f0047886dd3d766618d8d3fa05a2"
 metafile = true
 
 [[files]]

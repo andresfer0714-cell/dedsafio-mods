@@ -1,0 +1,13 @@
+name = "AdventureZ"
+filename = "adventurez-1.5.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/defK2XM3/versions/TTVOzI0u/adventurez-1.5.3.jar"
+hash-format = "sha512"
+hash = "d7f4f4470fedbe25ce3e9f7c1bc59e283f7f36d232e35225ee3f289ae8669d2e57780c8ec8b180da9cb293d2e725cf2055e49f4d8cdd03931f62b280ba27304c"
+
+[update]
+[update.modrinth]
+mod-id = "defK2XM3"
+version = "TTVOzI0u"
