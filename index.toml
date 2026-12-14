@@ -66,6 +66,11 @@ hash = "9dfb2db80792f779f77273123db29e420ee5f0047886dd3d766618d8d3fa05a2"
 metafile = true
 
 [[files]]
+file = "mods/framework.pw.toml"
+hash = "73ba52fce9064dfb0a3b78f1d96354b79c52db7e2a3e8ecc713da6429b4c5723"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "8b8bd0d850e997ae5c80d40b1da0d0b04fa08d64a11e6b140bad3f073c6c0434"
 metafile = true
@@ -123,6 +128,11 @@ metafile = true
 [[files]]
 file = "mods/prickle.pw.toml"
 hash = "122659d423e8fe5c47b4121bf382e5ceea0ea2c644cd0a08d577cf58ef55d495"
+metafile = true
+
+[[files]]
+file = "mods/refurbished-furniture.pw.toml"
+hash = "41fc8eca3b6ff12327a0a98d2faefbcbf9e7516464d17daa5a34b4fc9f4a14a1"
 metafile = true
 
 [[files]]
