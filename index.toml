@@ -116,6 +116,11 @@ hash = "333c34e3de821f145bbc4b491bedae541bc229172386612813d1f2dd4fc65ffe"
 metafile = true
 
 [[files]]
+file = "mods/mp4up.pw.toml"
+hash = "283c38f7c1ffe341c4f8fc470df97809fd070f2a3cadb89521f68ea9c8cd1a94"
+metafile = true
+
+[[files]]
 file = "mods/plasmo-voice.pw.toml"
 hash = "1b38e2ec8e5c63d80140f334245f8a46c12eb04448ceae9c4788a70d8baf8001"
 metafile = true

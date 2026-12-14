@@ -1,0 +1,8 @@
+name = "MP4UP"
+filename = "MP4UP.1.21.1.Fabric.jar"
+side = "both"
+
+[download]
+url = "https://github.com/andresfer0714-cell/dedsafio-mods/releases/download/mods-v4/MP4UP.1.21.1.Fabric.jar"
+hash-format = "sha256"
+hash = "de0b3bd307f1d3c313255083546ba3e7e3b99c7400f7bc0437b6a31eb5ac124c"
